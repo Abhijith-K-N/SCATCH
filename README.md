@@ -19,7 +19,7 @@ Scatch is a backend-powered marketplace where users can explore, buy, and sell s
 ## Installation & Setup
 1. **Clone the repository:**  
    ```sh
-   git clone https://github.com/Eshwarsai-07/scatch.git
+   git clone https://github.com/Abhijith-K-N/scatch.git
    ```
 2. **Navigate into the project folder:**  
    ```sh
